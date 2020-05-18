@@ -120,3 +120,5 @@ Por ejemplo, tenemos la relación `Sucursal`en la que trabaja un empleado con ll
 
 Están asociadas a los dominios, y delimita los posibles valores que pueden tomar los atributos de una relación.
 
+
+

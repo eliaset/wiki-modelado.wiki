@@ -1,4 +1,4 @@
-## Buenas prácticas para el diseño de bases de datos
+
 
 - Se debe evitar agregar información redundante en la base de datos, es decir, evitar poner información de sobra en los atributos de las relaciones.  Ejemplo `emp_nombre` en lugar de `nombreDelEmpleado`.
 

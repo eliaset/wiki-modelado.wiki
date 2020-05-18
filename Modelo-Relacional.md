@@ -87,9 +87,36 @@ CHECK(searchCondition),
 
 
 
+## Restricciones de integridad
+
+Para garantizar la normalización correcta en una base de datos es necesario que sus elementos cumplan con una serie de restricciones, conocidas como restricciones de integridad.
 
 
 
+#### Restricciones de dominio
+
+Están asociadas a los dominios, y delimita los posibles valores que pueden tomar los atributos de una relación.
 
 
+
+#### Restricciones de Entidad
+Son aplicables a las relaciones bases, es decir, a las relaciones que corresponden a una entidad en el modelo conceptual y cuyas tuplas se guardan físicamente en la base de datos.
+
+Esta restricción dice que la llave primaria de una base relación no puede ser nula o vacía.
+
+Por ejemplo, `emp_id` que es la llave primaria de la relación `Empleado`, no podría ser nula.
+
+
+
+#### Integridad referencial
+
+Esta restricción dice que si existe una llave foránea, esta debe referenciar a una llave primaria o llave candidata que permita identificar de manera única una tupla en una relación. Si no es así, la llave foránea debe ser nula. 
+
+Por ejemplo, tenemos la relación `Sucursal`en la que trabaja un empleado con llave primaria `emp_id`, luego esta llave sería la llave foránea que permite referenciar al empleado en la relación `Sucursal`.
+
+
+
+#### Restricciones de dominio
+
+Están asociadas a los dominios, y delimita los posibles valores que pueden tomar los atributos de una relación.
 

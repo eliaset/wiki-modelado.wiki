@@ -38,11 +38,108 @@ Se denomina cardinalidad a la cantidad de elementos asociados con la conectivida
 
 ​                                                  <img src="captures/cardinalidad.jpg" alt="" style="zoom:80%;" /> 
 
-  
+  **Proceso para hacer un modelo conceptual**
 
-  
+​			**Sucursal**
+
+| Atributo          | Valor     |
+| ----------------- | --------- |
+| idSucursal        | Numérico  |
+| dirección         | String    |
+| ciudad            | Varchar   |
+| códigoPostal      | Numérico  |
+| télefono1         | Numérico  |
+| télefono2         | Numérico  |
+| télefono3         | Numérico  |
+| fechaPosesionJefe | Fecha     |
+| nombreJefe        | String    |
+| bonoJefe          | Monetario |
+
+
+
+​		**Empleado**
+
+| Atributo   | Valor     |
+| ---------- | --------- |
+| idEmpleado | Numérico  |
+| nombre     | String    |
+| dirección  | Varchar   |
+| cargo      | String    |
+| salario    | Monetario |
+
+​		**Cliente**
+
+| Atributo        | Valor     |
+| --------------- | --------- |
+| idCliente       | Numérico  |
+| nombre          | String    |
+| télefono        | Numérico  |
+| email           | String    |
+| máxArriendo     | Monetario |
+| preferencia     | String    |
+| tipoPreferencia | Char      |
+
+​		**Contrato alquiler**
+
+| Atributo             | Valor     |
+| -------------------- | --------- |
+| idCliente            | Numérico  |
+| métodoPago           | Char      |
+| pagoDeposito         | Monetario |
+| duración             | Numérico  |
+| fechaInicio          | Fecha     |
+| fechaFin             | Fecha     |
+| códigoDepositoPagado | String    |
+| totalDeposito        | Monetario |
+
+​		**Propiedad**
+
+| Atributo     | Valor     |
+| ------------ | --------- |
+| idPropiedad  | Numérico  |
+| dirección    | Varchar   |
+| ciudad       | String    |
+| códigoPostal | Numérico  |
+| tipo         | char      |
+| área         | Numérico  |
+| alquiler     | Monetario |
+| datosDueño   | String    |
+
+​		**Periódico**
+
+| Atributo        | Valor    |
+| --------------- | -------- |
+| idPeriódico     | Numérico |
+| nombre          | String   |
+| dirección       | Varchar  |
+| teléfono        | Numérico |
+| personaContacto | String   |
+
+​		**Clasificado**
+
+| Atributo      | Valor     |
+| ------------- | --------- |
+| idClasificado | Numérico  |
+| resúmen       | String    |
+| costo         | Monetario |
+
+
 
 ​      
 
-​										  
+|                   | Sucursal                                                     | Empleado                                                     | Cliente                                                      | Contrato alquiler                                            | Propiedad                                                    | Periódico                                                | Clasificado                           |
+| ----------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | -------------------------------------------------------- | ------------------------------------- |
+| Sucursal          |                                                              | Una sucursal tiene muchos empleados                          | Una sucursal tiene muchos clientes registrados. El registro lo hace un empleado. Dato: fecha de registro |                                                              |                                                              |                                                          |                                       |
+| Empleado          | Un empleado es jefe en una sucursal Datos: fecha de inicio y bonificación | Un empleado **puede** ser supervisor de muchos empleados     | Un empleado **registra** un cliente en una sucursal. Dato: fecha de registro |                                                              | Un empleado administra hasta 100 propiedades                 |                                                          |                                       |
+| Cliente           | Un cliente está registrado en una sucursal. Dato: fecha de   | Un cliente es registrado en una sucursal por un empleado. Dato: fecha de registro | Un cliente puede hacer varios contratos de arrendamiento     | Un cliente puede hacer varios contratos de arrendamiento     |                                                              |                                                          |                                       |
+| Contrato alquiler |                                                              |                                                              | Un contrato de alquiler tiene un cliente                     |                                                              | Un contrato de alquiler tiene una propiedad a alquilar       |                                                          |                                       |
+| Propiedad         |                                                              | Una propiedad es administrada por un empleado                |                                                              | Una propiedad puede ser arrendada varias veces, por tanto tiene muchos contratos |                                                              | Es ofrecida en uno o más periódicos Datos: resumen/costo | Es ofrecida en uno o más clasificados |
+| Periódico         |                                                              |                                                              |                                                              |                                                              | Publica un clasificados sobre las propiedades. Datos: resumen/costo |                                                          | Pública uno o más clasificados        |
+| Clasificado       |                                                              |                                                              |                                                              |                                                              | Anuncia una propiedad                                        |                                                          | Es publicada en un periódico          |
+
+
+
+​	
+
+  
 

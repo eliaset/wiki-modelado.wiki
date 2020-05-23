@@ -40,6 +40,10 @@ Se denomina cardinalidad a la cantidad de elementos asociados con la conectivida
 
   **Proceso para hacer un modelo conceptual**
 
+
+
+Se iniciará reconociendo cuales son las entidades con sus respectivos atributos, después de esto se crea una tabla en la cual en la primer columna va el nombre del atributo, y el segunda columna su valor.
+
 ​			**Sucursal**
 
 | Atributo          | Valor     |
@@ -125,7 +129,7 @@ Se denomina cardinalidad a la cantidad de elementos asociados con la conectivida
 
 
 
-​      
+​      Al final este proceso, se procede a hacer una tabla entre las entidades para así determinar las relaciones que hay entre ellas.
 
 |                   | Sucursal                                                     | Empleado                                                     | Cliente                                                      | Contrato alquiler                                            | Propiedad                                                    | Periódico                                                | Clasificado                           |
 | ----------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | -------------------------------------------------------- | ------------------------------------- |

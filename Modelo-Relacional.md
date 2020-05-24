@@ -6,7 +6,7 @@ El modelo relacional es el paso en el que se pasa del modelo E-T a tablas y rela
 
 ## Elementos
 
-##### Relación o Tabla
+### Relación o Tabla
 
 Es una tabla con compuesta por filas y columnas.
 Las relaciones deben cumplir una serie de propiedades.
@@ -23,59 +23,57 @@ Las relaciones deben cumplir una serie de propiedades.
 
   
 
-##### Atributo
+### Atributo
 
  Es una columna en una tabla o relación.
 
 
 
-##### Dominio
+### Dominio
 
  Es un conjunto de los posibles valores que pueden tomar los atributos en una tabla.
 
 
 
-##### Tupla o Registro
+### Tupla o Registro
 
  Es una fila en una tabla.
 
 
 
-##### Grado
+### Grado
 
 Es el número de atributos o columnas en una tabla.
 
 
 
-##### Cardinalidad 
+### Tipos de relaciones
 
-Es el número de instancias que puede tener un entidad o relación representada por una tabla.
+Cuando se hace el mapeo de las relaciones desde el modelo conceptual al modelo relacional, las cardinalidades se transforman en diferentes tipos de relaciones.
 
+**Relación 1-1**: En este relación la llave primaria de la tabla A se convertirá en llave foránea en la tabla B y la llave primaria de la tabla B se convertirá en llave foránea en la tabla A. 
 
+**Relación 1-N**: En este relación  la llave primaria de la tabla A se convertirá en llave foránea en la tabla B.
 
-Hay una serie de distintas cardinalidades
+**Relación 1-N con identificación**: En esta relación la llave primaria de primaria de la tabla A se convierte en la llave primaria de la tabla B.
 
-….
-
-
-
-#### Llaves Relacionales.
+**Relación N-M**: Esta relación se convierte en una nueva tabla, en la que la llave primaria estará compuesta por las llaves primarias de las tablas A y B.
 
 
 
-##### Llave candidata
+### Llave candidata o identificador
 
-Es un atributo que podría identificar una tupla de manera única en una relación.
+Es un atributo que podría identificar una tupla de manera única en una relación o tabla.
 
 
 
-##### Llave primaria 
+### Llave primaria
 
 Es un atributo elegida del conjunto de atributos de llaves candidatas que identifica a una tupla de manera inequívoca en una relación.
 
 
 
-##### Llave foránea
+### Llave foránea
 
 Es un atributo o un conjunto de atributos que son la llave primaria en otra relación.
 
@@ -182,13 +180,13 @@ La sintaxis es como sigue:
 
 
 
-#### Campos 
+#### Campos
 
 Un campo es una columna en la tabla de una entidad. Un campo se traduce como un atributo en el modelo conceptual/lógico
 
 
 
-### Otros comandos importantes 
+### Otros comandos importantes
 
 ##### SELECT
 
@@ -379,7 +377,7 @@ FOREIGN KEY (llaveForanea) REFERENCES TablaReferencia ON NO ACTION,
 
 #### Restricciones generales
 
-Están asociadas a las requisitos o normas que debe cumplir la base de datos, los duales son establecidos por el adminitrador o por los usuarios de la misma.
+Están asociadas a las requisitos o normas que debe cumplir la base de datos, los duales son establecidos por el administrador o por los usuarios de la misma.
 
 
 La sintaxis es como sigue:
@@ -390,3 +388,4 @@ CREATE ASSERTION NombreAfirmacion
 CHECK(condicionBusqueda),
 ...
 ~~~
+

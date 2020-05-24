@@ -4,7 +4,7 @@
 
 Son los primordiales objetos de datos acerca de la información que se debe reunir. Suelen aludir a una persona, lugar, cosa o evento de tendencia. Su forma de representación en un modelo ER es un rectángulo como el que se verá a continuación: 
 
-<img src="C:\Users\mateo\OneDrive\Imágenes\wiki-modelado.wiki\captures\entidad.JPG" style="zoom:10%;" />
+<img src="C:\Users\mateo\OneDrive\Imágenes\wiki-modelado.wiki\captures\entidad.JPG" style="zoom:100%;" />
 
 ​                                                                          			
 

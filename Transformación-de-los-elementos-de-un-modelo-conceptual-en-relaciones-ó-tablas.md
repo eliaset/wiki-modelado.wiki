@@ -1,5 +1,3 @@
-
-
 ***obj 8b***, ***obj 11***
 
 ### Comparación entre los elementos del modelo conceptual y el modelo relacional
@@ -34,37 +32,31 @@ Partimos del modelo lógico.
 
 
 
-Se procede a convertir las entidades con sus atributos a tablas 
+Se procede a convertir las entidades con sus atributos a tablas , identificando las llaves primarias de cada una de ellas.
+
+Aquí las llave primaria es `#cli_id `
+
+![Entidad Cliente](captures/eCliente.jpg) ![Entidad ContratoAlquiler](captures/eContratoAlquiler.jpg)
 
 
 
-<img src="captures/Anotaci%C3%B3n%202020-05-23%20160420.jpg" alt="Propiedad" style="zoom: 67%;" />
+Y así con todas las tablas.
+
+Pasamos a establecer las relaciones entre las tablas; en este caso la relación es de uno a muchos. e indica que un cliente puede firmar varios contratos de alquiler.
 
 
 
-<img src="captures/Anotaci%C3%B3n%202020-05-23%20160347.jpg" style="zoom:67%;" />
+![](captures/eContratoAlquiler.jpg)
+
+![](captures/R1_N.jpg)
+
+![](captures/eCliente.jpg)
 
 
 
-![Empleado](captures/Anotaci%C3%B3n%202020-05-23%20230021.jpg)
+Realizamos este mismo proceso con todas las entidades.
 
-Y así con todas las tablas …
-
-
-
-Pasamos a establecer las relaciones entre las tablas 
-
-
-
-![](captures/Anotaci%C3%B3n%202020-05-23%20230021.jpg)        
-
-​     ![](captures/Anotaci%C3%B3n%202020-05-23%20232457.jpg)               
-
-   <img src="captures/Anotaci%C3%B3n%202020-05-23%20160420.jpg" style="zoom: 67%;" />
-
-
-
-En  este caso, un empleado puede administrar varias propiedades.
+Para finalmente hacemos la conversión al modelo relacional.
 
 
 

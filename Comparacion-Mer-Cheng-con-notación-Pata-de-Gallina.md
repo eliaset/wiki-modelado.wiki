@@ -10,9 +10,17 @@
 | Relación de uno a muchos    | --------------------------------------------------- |
 | Relación de muchos a muchos | --------------------------------------------------- |
 
-![alt text](merChen.png)
 
-![alt text](modeloLógico.jpg)
+
+![alt text](captures/merCheng.png)
+
+
+
+
+
+![alt text](captures/modeloL%C3%B3gico.jpg)
+
+
 
 
 

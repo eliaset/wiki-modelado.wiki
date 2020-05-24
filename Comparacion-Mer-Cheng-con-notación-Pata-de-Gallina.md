@@ -18,7 +18,7 @@
 
 
 
-![alt text](captures/modeloL%C3%B3gico.jpg)
+![](captures/modelo_logico.jpg)
 
 
 
